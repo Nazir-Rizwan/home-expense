@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Numbers line up nicely in lists and tables. */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
